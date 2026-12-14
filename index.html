@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoundIt Campus | Lost & Found</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                FoundIt<span>Campus.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="browse.html">Browse Items</a></li>
+                <li><a href="report.html">Report an Item</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Log In</a>
+                <a href="register.html" class="signup-btn">Get Started</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    YOUR CAMPUS LOST & FOUND PLATFORM
+                </span>
+
+                <h1>
+                    Lost something?
+                    <span>Let's get it back.</span>
+                </h1>
+
+                <p>
+                    A smarter way to reconnect people with their belongings.
+                    Search for lost items, report something you've found,
+                    and help make your campus community better.
+                </p>
+
+                <form action="browse.html" method="get" class="search-form">
+
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        name="search"
+                        placeholder="What are you looking for?"
+                    >
+
+                    <button type="submit">Search Items</button>
+
+                </form>
+
+                <div class="hero-actions">
+                    <a href="report.html" class="primary-btn">
+                        Report an Item →
+                    </a>
+
+                    <a href="browse.html" class="secondary-btn">
+                        Explore Items
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+
+                <div class="floating-card card-one">
+                    <span>✓</span>
+                    <div>
+                        <strong>Found something?</strong>
+                        <small>Help someone find it.</small>
+                    </div>
+                </div>
+
+                <div class="hero-circle">
+                    <span>🔎</span>
+                    <h3>Find it.</h3>
+                    <h3>Report it.</h3>
+                    <h3>Return it.</h3>
+                </div>
+
+                <div class="floating-card card-two">
+                    <span>♥</span>
+                    <div>
+                        <strong>Community first</strong>
+                        <small>Small actions matter.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-item">
+                <h2>01</h2>
+                <p>Report lost items</p>
+            </div>
+
+            <div class="stat-item">
+                <h2>02</h2>
+                <p>Discover found items</p>
+            </div>
+
+            <div class="stat-item">
+                <h2>03</h2>
+                <p>Reconnect with belongings</p>
+            </div>
+
+        </section>
+
+
+        <!-- Categories -->
+        <section class="categories section-padding">
+
+            <div class="section-heading">
+                <span>HOW CAN WE HELP?</span>
+                <h2>What are you looking for?</h2>
+                <p>
+                    Whether you've lost something or found something,
+                    we're here to help.
+                </p>
+            </div>
+
+            <div class="category-container">
+
+                <article class="category-card lost-card">
+
+                    <div class="category-icon">🔍</div>
+
+                    <span class="category-label">LOOKING FOR SOMETHING?</span>
+
+                    <h3>I've Lost Something</h3>
+
+                    <p>
+                        Search through reported found items and
+                        reconnect with your missing belongings.
+                    </p>
+
+                    <a href="browse.html?type=lost">
+                        Find My Item →
+                    </a>
+
+                </article>
+
+
+                <article class="category-card found-card">
+
+                    <div class="category-icon">🤝</div>
+
+                    <span class="category-label">FOUND SOMETHING?</span>
+
+                    <h3>I've Found Something</h3>
+
+                    <p>
+                        Help someone recover their belongings.
+                        Report an item you've discovered on campus.
+                    </p>
+
+                    <a href="report.html">
+                        Report Found Item →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recently Reported Items -->
+        <section class="recent-items section-padding">
+
+            <div class="section-heading recent-heading">
+
+                <div>
+                    <span>THE LATEST UPDATES</span>
+                    <h2>Recently Reported Items</h2>
+                    <p>
+                        Take a look at some items recently reported
+                        by the campus community.
+                    </p>
+                </div>
+
+                <a href="browse.html" class="view-all">
+                    View All Items →
+                </a>
+
+            </div>
+
+
+            <div class="items-container">
+
+                <article class="item-card">
+
+                    <div class="item-image">
+                        <img
+                            src="images/wallet.jpg"
+                            alt="Black wallet"
+                        >
+                        <span class="status lost-status">Lost</span>
+                    </div>
+
+                    <div class="item-info">
+
+                        <span class="item-category">PERSONAL ACCESSORIES</span>
+
+                        <h3>Black Wallet</h3>
+
+                        <p>📍 University Library</p>
+
+                        <a href="item-details.html">
+                            View Details →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="item-card">
+
+                    <div class="item-image">
+                        <img
+                            src="images/laptop.jpg"
+                            alt="Silver laptop"
+                        >
+                        <span class="status found-status">Found</span>
+                    </div>
+
+                    <div class="item-info">
+
+                        <span class="item-category">ELECTRONICS</span>
+
+                        <h3>Silver Laptop</h3>
+
+                        <p>📍 Computer Laboratory</p>
+
+                        <a href="item-details.html">
+                            View Details →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Call To Action -->
+        <section class="cta">
+
+            <div>
+                <span>BE PART OF THE SOLUTION</span>
+
+                <h2>
+                    One small report can make someone's day.
+                </h2>
+
+                <p>
+                    Join your campus community in making lost
+                    belongings easier to find.
+                </p>
+            </div>
+
+            <a href="report.html">
+                Report an Item →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    FoundIt<span>Campus.</span>
+                </a>
+
+                <p>
+                    Connecting people with their belongings
+                    through a stronger campus community.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse Items</a>
+                <a href="report.html">Report an Item</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Log In</a>
+                <a href="register.html">Create Account</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 FoundIt Campus. All rights reserved.</p>
+            <p>Find it. Report it. Return it.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
